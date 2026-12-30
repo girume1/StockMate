@@ -1,0 +1,3 @@
+<resources>
+    <style name="Circle" parent=""><item name="cornerSize">50%</item></style>
+</resources>

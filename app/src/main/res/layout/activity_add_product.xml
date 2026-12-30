@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6FA"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+<ImageButton android:layout_width="48dp" android:layout_height="48dp"
+    android:id="@+id/btnBack"
+    android:background="?android:attr/selectableItemBackgroundBorderless"
+    android:contentDescription="Back"
+    android:src="@drawable/ic_back" />
+
+
+        <TextView
+            android:id="@+id/tvFormTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Add product"
+            android:textColor="#2563EB"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etProductName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Product name"
+            android:inputType="textCapWords"
+            android:minHeight="56dp"
+            android:textColor="#1E293B"
+            android:textColorHint="#64748B" />
+
+        <EditText
+            android:id="@+id/etCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Category"
+            android:inputType="textCapWords"
+            android:minHeight="56dp"
+            android:textColor="#1E293B"
+            android:textColorHint="#64748B" />
+
+        <EditText
+            android:id="@+id/etPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Price (ETB)"
+            android:inputType="numberDecimal"
+            android:minHeight="56dp"
+            android:textColor="#1E293B"
+            android:textColorHint="#64748B" />
+
+        <EditText
+            android:id="@+id/etQuantity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Quantity"
+            android:inputType="number"
+            android:minHeight="56dp"
+            android:textColor="#1E293B"
+            android:textColorHint="#64748B" />
+
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top"
+            android:hint="Description (optional)"
+            android:inputType="textMultiLine|textCapSentences"
+            android:minLines="3"
+            android:textColor="#1E293B"
+            android:textColorHint="#64748B" />
+
+        <ImageView android:layout_width="match_parent" android:layout_height="220dp" android:id="@+id/ivProduct" android:importantForAccessibility="no" android:scaleType="fitCenter" android:visibility="gone" />
+<Button android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:id="@+id/btnImage" android:text="Choose image" android:layout_marginTop="10dp" android:backgroundTint="#2563EB" android:textColor="#FFFFFF" />
+<Button
+            android:id="@+id/btnSaveProduct"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#2563EB"
+            android:text="Save product"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnDeleteProduct"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#FEE2E2"
+            android:text="Delete product"
+            android:textColor="#DC2626"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>

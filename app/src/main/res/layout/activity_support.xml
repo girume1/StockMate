@@ -1,0 +1,35 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F4F6FA" android:fitsSystemWindows="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+<ImageButton android:layout_width="48dp" android:layout_height="48dp" android:id="@+id/btnBack" android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="Back" android:src="@drawable/ic_back" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/hero" android:padding="24dp" android:gravity="center">
+<ImageView android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_headset" app:tint="#FFFFFF" android:importantForAccessibility="no" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Help Center" android:textSize="24sp" android:textColor="#FFFFFF" android:textStyle="bold" android:gravity="center" android:layout_marginTop="8dp" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="How can we help you today?" android:textSize="14sp" android:textColor="#DBEAFE" android:gravity="center" />
+</LinearLayout>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Quick answers" android:textSize="14sp" android:textColor="#1E293B" android:textStyle="bold" android:layout_marginTop="14dp" android:layout_marginBottom="6dp" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/card" android:padding="16dp" android:layout_marginTop="12dp" >
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="How do I add a product?" android:textSize="16sp" android:textColor="#1E293B" android:textStyle="bold" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Open Inventory and tap the + button." android:textSize="14sp" android:textColor="#64748B" android:layout_marginTop="4dp" />
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/card" android:padding="16dp" android:layout_marginTop="12dp" >
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="How do I edit or delete one?" android:textSize="16sp" android:textColor="#1E293B" android:textStyle="bold" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tap the product in your Inventory list." android:textSize="14sp" android:textColor="#64748B" android:layout_marginTop="4dp" />
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/card" android:padding="16dp" android:layout_marginTop="12dp" >
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="I forgot my password" android:textSize="16sp" android:textColor="#1E293B" android:textStyle="bold" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="On the login screen, tap Forgot password." android:textSize="14sp" android:textColor="#64748B" android:layout_marginTop="4dp" />
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/card" android:padding="16dp" android:layout_marginTop="12dp" >
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Send us a message" android:textSize="18sp" android:textColor="#1E293B" android:textStyle="bold" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your name" android:textSize="14sp" android:textColor="#1E293B" android:textStyle="bold" android:layout_marginTop="14dp" android:layout_marginBottom="6dp" />
+<EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/etName" android:hint="Enter your name" android:inputType="textPersonName" android:background="@drawable/field_bg" android:padding="14dp" android:textColor="#1E293B" android:textColorHint="#64748B"  />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Email address" android:textSize="14sp" android:textColor="#1E293B" android:textStyle="bold" android:layout_marginTop="14dp" android:layout_marginBottom="6dp" />
+<EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/etEmail" android:hint="Enter your email" android:inputType="textEmailAddress" android:background="@drawable/field_bg" android:padding="14dp" android:textColor="#1E293B" android:textColorHint="#64748B"  />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Subject" android:textSize="14sp" android:textColor="#1E293B" android:textStyle="bold" android:layout_marginTop="14dp" android:layout_marginBottom="6dp" />
+<Spinner android:layout_width="match_parent" android:layout_height="52dp" android:id="@+id/spSubject" android:entries="@array/subjects" android:background="@drawable/field_bg" android:padding="6dp" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Message" android:textSize="14sp" android:textColor="#1E293B" android:textStyle="bold" android:layout_marginTop="14dp" android:layout_marginBottom="6dp" />
+<EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/etMessage" android:hint="Describe your problem..." android:inputType="textMultiLine" android:background="@drawable/field_bg" android:padding="14dp" android:textColor="#1E293B" android:textColorHint="#64748B" android:minLines="5" android:gravity="top" />
+<Button android:layout_width="match_parent" android:layout_height="56dp" android:id="@+id/btnSend" android:text="Send message" android:layout_marginTop="16dp" android:backgroundTint="#2563EB" android:textColor="#FFFFFF" />
+</LinearLayout>
+</LinearLayout>
+</ScrollView>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF"
+    android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/navHome"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:drawableTop="@drawable/ic_home"
+        android:gravity="center"
+        android:padding="8dp"
+        android:text="Home"
+        android:textColor="#2563EB" />
+    <TextView
+        android:id="@+id/navInventory"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:drawableTop="@drawable/ic_list"
+        android:gravity="center"
+        android:padding="8dp"
+        android:text="Inventory"
+        android:textColor="#2563EB" />
+    <TextView
+        android:id="@+id/navMenu"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:drawableTop="@drawable/ic_menu"
+        android:gravity="center"
+        android:padding="8dp"
+        android:text="Menu"
+        android:textColor="#2563EB" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:background="@drawable/card" android:padding="12dp" android:layout_marginHorizontal="20dp" android:layout_marginBottom="12dp" android:gravity="center_vertical">
+<ImageView android:layout_width="110dp" android:layout_height="110dp" android:id="@+id/ivItem" android:importantForAccessibility="no" android:background="#EFF6FF" />
+<LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="14dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvItemName" android:text="" android:textSize="18sp" android:textColor="#1E293B" android:textStyle="bold" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvItemCategory" android:text="" android:textSize="14sp" android:textColor="#64748B"  />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvItemPriceQuantity" android:text="" android:textSize="14sp" android:textColor="#2563EB" android:layout_marginTop="8dp" />
+<TextView android:id="@+id/tvItemDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:ellipsize="end" android:maxLines="3" android:textColor="#64748B" android:textSize="13sp" />
+</LinearLayout>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:background="@drawable/card" android:padding="14dp" android:layout_marginTop="12dp" android:gravity="center_vertical">
+<TextView android:layout_width="52dp" android:layout_height="52dp" android:id="@+id/tvInitials" android:background="@drawable/avatar_bg" android:gravity="center" android:textColor="#2563EB" android:textStyle="bold" android:textSize="18sp" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="16dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvName" android:text="" android:textSize="17sp" android:textColor="#1E293B" android:textStyle="bold" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvId" android:text="" android:textSize="14sp" android:textColor="#64748B"  />
+</LinearLayout>
+</LinearLayout>

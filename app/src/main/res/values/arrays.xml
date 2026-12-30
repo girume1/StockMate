@@ -1,0 +1,13 @@
+<resources>
+    <string-array name="questions">
+        <item>What was your first school?</item>
+        <item>What is your favourite food?</item>
+        <item>Which town were you born in?</item>
+    </string-array>
+    <string-array name="subjects">
+        <item>Login problem</item>
+        <item>Product problem</item>
+        <item>Suggestion</item>
+        <item>Other</item>
+    </string-array>
+</resources>

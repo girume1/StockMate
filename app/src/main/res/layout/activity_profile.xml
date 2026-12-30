@@ -1,0 +1,13 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F4F6FA" android:fitsSystemWindows="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+<ImageButton android:layout_width="48dp" android:layout_height="48dp" android:id="@+id/btnBack" android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="Back" android:src="@drawable/ic_back" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Profile" android:textSize="28sp" android:textColor="#1E293B" android:textStyle="bold" />
+<com.google.android.material.imageview.ShapeableImageView android:id="@+id/ivPhoto" android:layout_width="104dp" android:layout_height="104dp" android:src="@drawable/ic_logo" android:scaleType="centerCrop" app:shapeAppearanceOverlay="@style/Circle" android:layout_gravity="center_horizontal" />
+<Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/btnPhoto" style="?android:attr/borderlessButtonStyle" android:layout_gravity="center_horizontal" android:text="Change photo" android:textColor="#2563EB" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ACCOUNT" android:textSize="12sp" android:textColor="#64748B" android:layout_marginTop="20dp" android:layout_marginBottom="8dp" android:layout_marginStart="8dp" android:textStyle="bold" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/card" android:padding="16dp">
+<EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/etUsername" android:hint="Username" android:inputType="textPersonName" android:minHeight="52dp" android:textColor="#1E293B" />
+<Button android:layout_width="match_parent" android:layout_height="52dp" android:id="@+id/btnSaveName" android:text="Save username" android:layout_marginTop="12dp" android:backgroundTint="#2563EB" android:textColor="#FFFFFF" />
+</LinearLayout>
+</LinearLayout>
+</ScrollView>
